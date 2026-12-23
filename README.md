@@ -1,19 +1,22 @@
-## Hi, I'm Proma 👋
+## ## // Tahsin
 
+<p align="left">
+  <img src="https://giffiles.alphacoders.com/222/222957.gif" width="320" alt="focus" />
+</p>
 
-![Hisoka](https://giffiles.alphacoders.com/222/222957.gif)
+`NULL DISCONNECTED... System is in progress.`
 
-- 🔭 I'm currently working on C projects and learning Verilog (ELEC2141)
-- 🌱 I'm currently learning Verilog, digital logic design, and embedded systems
-- 👯 I'm looking to collaborate on hardware/embedded projects
-- 🤔 I'm looking for help with Verilog and microcontroller basics
-- 💬 Ask me about C, data structures, digital logic
-- 😄 Pronouns: she/her
-- ⚡ Fun fact: NULL DISCONNECTED... System is in progress
+- **building:** C projects · Verilog (`ELEC2141`)
+- **focus:** digital logic design · embedded systems · data structures
+- **open to:** hardware / embedded collabs
+- **ask me about:** C · data structures · digital logic
+- **status:** `job's not finished.`
 
-### 🛠️ Tech Stack
-![C](https://img.shields.io/badge/C-00599C?style=flat&logo=c&logoColor=white)
-![Verilog](https://img.shields.io/badge/Verilog-black?style=flat)
+### Tech Stack
+![C](https://img.shields.io/badge/C-00599C?style=for-the-badge&logo=c&logoColor=white)
+![Verilog](https://img.shields.io/badge/Verilog-111111?style=for-the-badge)
 
-### 📊 GitHub Stats
-![Proma's GitHub stats](https://github-readme-stats-fast.vercel.app/api?username=PromaZayneee&show_icons=true&theme=dark)
+### GitHub Stats
+<p align="left">
+  <img src="https://github-readme-stats-fast.vercel.app/api?username=PromaZayneee&show_icons=true&theme=tokyonight&hide_border=true&bg_color=0D1117" alt="tahsin's GitHub stats" />
+</p>
