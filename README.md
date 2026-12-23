@@ -1,7 +1,7 @@
-## ## // Tahsin
+## Tahsin
 
 <p align="left">
-  <img src="https://giffiles.alphacoders.com/222/222957.gif" width="320" alt="focus" />
+  <img src="./kobe.png" width="260" alt="job's not finished" />
 </p>
 
 `NULL DISCONNECTED... System is in progress.`
